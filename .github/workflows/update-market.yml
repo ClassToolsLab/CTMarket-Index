@@ -2,8 +2,8 @@ name: Update classroom tools market
 
 on:
   schedule:
-    # Refresh daily at 04:00 UTC (12:00 Beijing time).
-    - cron: "0 4 * * *"
+    # Refresh weekly on Sunday and Thursday at 04:00 UTC (12:00 Beijing time).
+    - cron: "0 4 * * 0,4"
   workflow_dispatch:
   push:
     branches:
